@@ -1,0 +1,10 @@
+build/
+dist/
+*.elf
+*.nacp
+*.map
+*.nro
+romfs/biblia.sqlite
+*.log
+__pycache__/
+.DS_Store
